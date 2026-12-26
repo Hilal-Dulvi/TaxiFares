@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+dubai_taxi_fares.csv
+__pycache__/
+*.py[cod]
+eda_report.txt
+feature_selection.csv
+cv_comparison.csv
+final_test_metrics.json
+test_predictions.csv
+worst_predictions.csv
+predicted_vs_actual.png
+residuals.png
